@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img">
+<title>AVANCE — AI-assisted job search and application workspace</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080f1c"/><stop offset="1" stop-color="#12282e"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#20d7df" stroke-opacity=".07"/></pattern></defs>
+<rect x="1" y="1" width="898" height="208" rx="14" fill="url(#bg)" stroke="#2f787d" stroke-width="2"/>
+<rect x="2" y="2" width="896" height="206" rx="13" fill="url(#g)"/>
+<path d="M22 54V22H62M838 22H878V54M22 156V188H62M838 188H878V156" fill="none" stroke="#20d7df" stroke-opacity=".75" stroke-width="2"/>
+<g transform="translate(48,57)">
+<rect width="88" height="88" rx="19" fill="#112b30" stroke="#20d7df" stroke-width="1.5"/>
+<path d="M21 63 44 22 67 63M30 48h28M45 22 61 50" fill="none" stroke="#55d6a0" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<path d="M18 70h52" stroke="#20d7df" stroke-opacity=".45"/>
+</g>
+<text x="158" y="99" font-size="51" font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" fill="#edf8f7" letter-spacing="3">AVANCE</text>
+<text x="161" y="134" font-size="19" font-family="DejaVu Sans,Arial,sans-serif" fill="#9ae2dc">AI-assisted job search and application workspace</text>
+<text x="161" y="163" font-size="13" font-family="DejaVu Sans Mono,monospace" fill="#91a0b7">PYTHON  /  AI MATCHING  /  DESKTOP AUTOMATION</text>
+<g transform="translate(694 44)" fill="none" stroke="#2f787d" stroke-width="1.4">
+<rect width="147" height="121" rx="9" fill="#111a2b"/>
+<path d="M0 24H147M36 24V121"/>
+<circle cx="11" cy="12" r="2.5" fill="#20d7df"/><circle cx="21" cy="12" r="2.5" fill="#55d6a0"/>
+<path d="M9 38h18M9 48h18M9 58h18M9 68h18" stroke="#4e8793"/>
+<rect x="45" y="34" width="91" height="20" rx="3" fill="#102e32"/><rect x="45" y="61" width="91" height="20" rx="3"/><rect x="45" y="88" width="91" height="20" rx="3"/>
+<path d="M52 44h49M52 71h34M52 98h44" stroke="#55d6a0" stroke-width="2" stroke-linecap="round"/><path d="M116 44l4 4 8-8M116 71h12M116 98h12" stroke="#20d7df" stroke-linecap="round"/>
+</g></svg>
