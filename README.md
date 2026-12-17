@@ -22,9 +22,32 @@ My focus is to reduce repetitive work while making the reasoning behind a match 
 | Resume Builder | Shared CV library, editable DOCX working copy, document preview and PDF export workflow |
 | Application preparation | Job-specific CV review copies, cover-letter drafts, evidence checklist and manual review |
 | Autopilot | Background workflow for discovery, enrichment, matching and preparation; prioritisation and run reports |
-| Smart Apply | Experimental browser-assisted contact-field completion and document upload, subject to user approval |
+| Smart Apply | Experimental feature — currently unavailable in the installed desktop version |
 | Application workspace | Track preparation status, reviewed packs and manually recorded submissions |
 | Training advert filter | Rule-based exclusion and archival of confirmed commercial course advertisements, while retaining ambiguous and application-linked records |
+
+## Application showcase
+
+Screenshots have been edited using fictional sample
+data to protect personal information.
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Job discovery
+![Find Jobs](screenshots/find-jobs.png)
+
+### AI Matching
+![AI Matching](screenshots/ai-matching.png)
+
+### Application tracking
+![Applications](screenshots/applications.png)
+
+### Resume Builder
+![Resume Builder](screenshots/resume-builder.png)
+
+### Job source configuration
+![Settings](screenshots/settings.png)
 
 ## How the system works
 
